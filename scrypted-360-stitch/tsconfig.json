@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "target": "es2021",
+    "module": "es2022",
+    "moduleResolution": "bundler",
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "skipLibCheck": true,
+    "strict": false,
+    "outDir": "dist",
+    "sourceMap": true,
+    "declaration": false,
+    "lib": ["es2018", "dom"]
+  },
+  "include": ["src"]
+}
